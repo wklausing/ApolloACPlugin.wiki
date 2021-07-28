@@ -1,5 +1,3 @@
-# Rule Configuration
-
 Rules can be configured in rules.json which consists of a JSON array with each JSON object being a seperate rule. Rules can be differentiated by category: header (Header-based access control) and purpose (Purpose-based access control). Below you can see the overall structure of each rule category and at least one example for each rule.
 
 ## Header Access Control

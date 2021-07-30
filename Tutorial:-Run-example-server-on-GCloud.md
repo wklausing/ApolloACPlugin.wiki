@@ -23,20 +23,21 @@
 ```
 #### Adding data into MySQL:
 ```
-1. git clone https://github.com/wklausing/PENG.git
-2. cd PENG/server/
+1. git clone https://github.com/wklausing/ApoloACPlugin.git
+2. cd ApoloACPlugin/ACPlugin/
 3. npm install
-4. npm install --dev
-5. cd src
-6. node index.js
-7. CTRL+C
-8. cd ../../dataset
-9. unar fitbitData.rar
-10. cd ../server
-11. node src/fillDb.js
-12. Exit after no more console logs: CTRL+C
-13. cd src
-14. node index.js
+4. cd ../examples/server
+5. npm install
+6. cd src
+7. node index.js
+8. CTRL+C
+9. cd ../../dataset
+10. unar fitbitData.rar
+11. cd ../server
+12. node src/fillDb.js
+13. Exit after no more console logs: CTRL+C
+14. cd src
+15. node index.js
 ```
 - Steps 1-6: Creates database tables
 - Steps 7-12: Fills database with test data
